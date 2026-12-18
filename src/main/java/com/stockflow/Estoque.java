@@ -5,10 +5,12 @@ import java.util.ArrayList;
 
 public class Estoque {
 
-    private final ArrayList<Produto> produtos;
+    private ArrayList<Produto> produtos;
+    private ArrayList<Venda> vendas;
 
     public Estoque() {
         produtos = new ArrayList<>();
+        vendas = new ArrayList<>();
     }
 
     public void cadastrarProduto(Produto produto) {
@@ -69,6 +71,7 @@ public class Estoque {
 
         if (produto == null || novoNome == null
                 || novoNome.trim().isEmpty()
+                || !Double.isFinite(novoPreco)
                 || novoPreco < 0 || novaQuantidade < 0) {
             return false;
         }
@@ -92,11 +95,48 @@ public class Estoque {
             return false;
         }
 
+        Venda venda = new Venda(
+            produto.getNome(),
+            quantidadeVendida,
+            produto.getPreco()
+        );
+
         produto.setQuantidade(
             produto.getQuantidade() - quantidadeVendida
         );
 
+        vendas.add(venda);
+
         return true;
     }
+
+    public void listarVendas() {
+
+        if (vendas.isEmpty()) {
+            System.out.println("\nNenhuma venda registrada.");
+            return;
+        }
+
+        System.out.println("\n========== HISTÓRICO DE VENDAS ==========");
+
+        double faturamentoTotal = 0;
+
+        for (Venda venda : vendas) {
+
+            System.out.println("----------------------------------------");
+            System.out.println("Produto: " + venda.getNomeProduto());
+            System.out.println("Quantidade: " + venda.getQuantidade());
+            System.out.println("Preço unitário: R$ " + venda.getPrecoUnitario());
+            System.out.println("Valor total: R$ " + venda.getValorTotal());
+            System.out.println("Data: " + venda.getData());
+
+            faturamentoTotal += venda.getValorTotal();
+        }
+
+        System.out.println("----------------------------------------");
+        System.out.println("Quantidade de vendas: " + vendas.size());
+        System.out.printf("Faturamento total: R$ %.2f%n", faturamentoTotal);
+    }
 }
+
 
