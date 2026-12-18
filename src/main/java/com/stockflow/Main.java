@@ -7,6 +7,8 @@ public class Main {
 
     public static void main(String[] args) {
 
+        Database.inicializar();
+
         Scanner scanner = new Scanner(System.in);
         Estoque estoque = new Estoque();
         int opcao = -1;
@@ -26,6 +28,7 @@ public class Main {
             System.out.println("5 - Atualizar produto");
             System.out.println("6 - Registrar venda");
             System.out.println("7 - Histórico de vendas");
+            System.out.println("8 - Relatório financeiro");
             System.out.println("0 - Sair");
             System.out.println("====================================");
 
@@ -79,8 +82,13 @@ public class Main {
                         if (encontrado != null) {
                             System.out.println("\nProduto encontrado!");
                             System.out.println("Nome: " + encontrado.getNome());
-                            System.out.printf("Preço: R$ %.2f%n", encontrado.getPreco());
-                            System.out.println("Quantidade: " + encontrado.getQuantidade());
+                            System.out.printf(
+                                "Preço: R$ %.2f%n",
+                                encontrado.getPreco()
+                            );
+                            System.out.println(
+                                "Quantidade: " + encontrado.getQuantidade()
+                            );
                         } else {
                             System.out.println("Produto não encontrado.");
                         }
@@ -125,7 +133,9 @@ public class Main {
                         if (atualizado) {
                             System.out.println("Produto atualizado com sucesso!");
                         } else {
-                            System.out.println("Não foi possível atualizar o produto.");
+                            System.out.println(
+                                "Não foi possível atualizar o produto."
+                            );
                         }
                         break;
 
@@ -147,7 +157,9 @@ public class Main {
                             System.out.println("Estoque atualizado.");
                         } else {
                             System.out.println("Não foi possível realizar a venda.");
-                            System.out.println("Verifique o produto e a quantidade disponível.");
+                            System.out.println(
+                                "Verifique o produto e a quantidade disponível."
+                            );
                         }
                         break;
 
@@ -155,17 +167,30 @@ public class Main {
                         estoque.listarVendas();
                         break;
 
+                    case 8:
+                        estoque.gerarRelatorio();
+                        break;
+
                     case 0:
                         System.out.println("\nEncerrando o StockFlow...");
-                        System.out.println("Obrigado por utilizar nosso sistema!");
+                        System.out.println(
+                            "Obrigado por utilizar nosso sistema!"
+                        );
                         break;
 
                     default:
-                        System.out.println("Opção inválida. Tente novamente.");
+                        System.out.println(
+                            "Opção inválida. Tente novamente."
+                        );
                 }
 
             } catch (NumberFormatException e) {
-                System.out.println("Valor inválido! Digite um número válido.");
+                System.out.println(
+                    "Valor inválido! Digite um número válido."
+                );
+
+            } catch (IllegalArgumentException e) {
+                System.out.println("Erro: " + e.getMessage());
             }
         }
 
