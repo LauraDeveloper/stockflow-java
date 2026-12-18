@@ -1,22 +1,21 @@
 # StockFlow
 
-Sistema de gerenciamento de estoque e controle de vendas desenvolvido em Java.
+Sistema de gerenciamento de estoque e vendas desenvolvido em Java, com persistência de dados utilizando SQLite.
 
-O StockFlow permite cadastrar e gerenciar produtos, acompanhar quantidades disponíveis, registrar vendas e consultar relatórios financeiros. Os dados são armazenados em um banco SQLite, garantindo persistência mesmo após o encerramento do sistema.
+O StockFlow foi criado com o objetivo de facilitar o controle de produtos, acompanhar movimentações de estoque e registrar vendas de maneira organizada.
 
 ## Funcionalidades
 
 - Cadastro de produtos.
 - Listagem de produtos cadastrados.
 - Busca de produtos.
-- Atualização de informações e quantidades.
+- Atualização de informações.
 - Remoção de produtos.
+- Controle de quantidade em estoque.
 - Registro de vendas.
-- Atualização automática do estoque após cada venda.
 - Histórico de vendas.
 - Relatório financeiro.
-- Persistência de dados com SQLite.
-- Proteção contra cadastro de produtos duplicados.
+- Armazenamento de dados com SQLite.
 
 ## Tecnologias utilizadas
 
@@ -41,5 +40,60 @@ stockflow-java/
 │                   ├── Venda.java
 │                   └── Database.java
 ├── pom.xml
-├── .gitignore
-└── README.md
+├── README.md
+├── LICENSE
+└── .gitignore
+```
+
+## Como executar
+
+### Pré-requisitos
+
+- Java JDK 21 ou superior.
+- Maven instalado.
+
+### Passos
+
+1. Clone o repositório:
+
+```bash
+git clone https://github.com/LauraDeveloper/stockflow-java.git
+```
+
+2. Entre na pasta:
+
+```bash
+cd stockflow-java
+```
+
+3. Compile o projeto:
+
+```bash
+mvn clean compile
+```
+
+4. Execute a aplicação:
+
+```bash
+mvn exec:java -Dexec.mainClass="com.stockflow.Main"
+```
+
+O banco de dados SQLite é utilizado para armazenar as informações da aplicação.
+
+## Desenvolvedora
+
+**Anna Laura Silva**
+
+Estudante de Análise e Desenvolvimento de Sistemas (ADS).
+
+- GitHub: [@LauraDeveloper](https://github.com/LauraDeveloper)
+
+## Próximos passos
+
+- Desenvolvimento de uma interface web.
+- Dashboard para visualização de indicadores.
+- Aprimoramento dos relatórios financeiros.
+
+---
+
+Projeto desenvolvido para fins de aprendizado e prática em desenvolvimento de software.
