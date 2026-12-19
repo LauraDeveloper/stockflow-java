@@ -75,6 +75,7 @@ Aplicar conhecimentos de programação orientada a objetos, persistência de dad
 
 **Anna Laura Silva**
 
-Estudante de Análise e Desenvolvimento de Sistemas — UEPB.
+Estudante de Análise e Desenvolvimento de Sistemas na UEPB.
 
-[GitHub](https://github.com/LauraDeveloper)
+- GitHub: [@LauraDeveloper](https://github.com/LauraDeveloper)
+- Projeto: [StockFlow](https://github.com/LauraDeveloper/stockflow-java)
