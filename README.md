@@ -2,16 +2,33 @@
 
 Sistema de gerenciamento de estoque e vendas desenvolvido em Java, com interface gráfica JavaFX e banco de dados SQLite.
 
-O StockFlow foi criado para facilitar o controle de produtos, acompanhar movimentações de estoque e registrar vendas em um único sistema.
+O projeto permite cadastrar produtos, controlar o estoque, registrar vendas e acompanhar indicadores por meio de uma interface gráfica.
+
+## Demonstração
+
+### Dashboard
+![Dashboard](docs/images/dashboard.png)
+
+### Produtos
+![Produtos](docs/images/produtos.png)
+
+### Estoque
+![Estoque](docs/images/estoque.png)
+
+### Vendas
+![Vendas](docs/images/vendas.png)
+
+### Relatórios
+![Relatórios](docs/images/relatorios.png)
 
 ## Funcionalidades
 
-- **Dashboard:** visualização de indicadores gerais do sistema.
-- **Produtos:** cadastro, consulta, atualização e exclusão de produtos.
-- **Estoque:** acompanhamento das quantidades disponíveis e do valor total em estoque.
-- **Vendas:** registro de vendas com atualização automática do estoque.
-- **Histórico de vendas:** consulta das vendas realizadas.
-- **Relatórios:** visualização de indicadores de vendas e estoque.
+- Dashboard com indicadores gerais.
+- Cadastro, consulta, atualização e exclusão de produtos.
+- Controle de quantidades e valores em estoque.
+- Registro de vendas com baixa automática no estoque.
+- Histórico de vendas.
+- Relatórios de estoque e faturamento.
 
 ## Tecnologias utilizadas
 
@@ -27,7 +44,7 @@ O StockFlow foi criado para facilitar o controle de produtos, acompanhar movimen
 
 ### Pré-requisitos
 
-- Java JDK 21 ou superior.
+- JDK 21 ou superior.
 - Maven instalado.
 
 ### Instalação
@@ -44,32 +61,20 @@ Entre na pasta:
 cd stockflow-java
 ```
 
-Execute o projeto:
+Execute:
 
 ```bash
 mvn javafx:run
 ```
 
-## Estrutura do projeto
+## Objetivo do projeto
 
-```text
-stockflow-java/
-├── src/
-│   └── main/
-│       ├── java/com/stockflow/
-│       └── resources/
-├── pom.xml
-└── README.md
-```
-
-## Objetivo
-
-Este projeto tem como objetivo aplicar conhecimentos de programação orientada a objetos, persistência de dados, integração com banco de dados e desenvolvimento de interfaces gráficas em Java.
+Aplicar conhecimentos de programação orientada a objetos, persistência de dados, integração com banco de dados, desenvolvimento de interfaces gráficas e organização de projetos Java.
 
 ## Autora
 
 **Anna Laura Silva**
 
-Estudante de Análise e Desenvolvimento de Sistemas na UEPB.
+Estudante de Análise e Desenvolvimento de Sistemas — UEPB.
 
-GitHub: [@LauraDeveloper](https://github.com/LauraDeveloper)
+[GitHub](https://github.com/LauraDeveloper)
