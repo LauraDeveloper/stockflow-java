@@ -1,49 +1,27 @@
 # StockFlow
 
-Sistema de gerenciamento de estoque e vendas desenvolvido em Java, com persistência de dados utilizando SQLite.
+Sistema de gerenciamento de estoque e vendas desenvolvido em Java, com interface gráfica JavaFX e banco de dados SQLite.
 
-O StockFlow foi criado com o objetivo de facilitar o controle de produtos, acompanhar movimentações de estoque e registrar vendas de maneira organizada.
+O StockFlow foi criado para facilitar o controle de produtos, acompanhar movimentações de estoque e registrar vendas em um único sistema.
 
 ## Funcionalidades
 
-- Cadastro de produtos.
-- Listagem de produtos cadastrados.
-- Busca de produtos.
-- Atualização de informações.
-- Remoção de produtos.
-- Controle de quantidade em estoque.
-- Registro de vendas.
-- Histórico de vendas.
-- Relatório financeiro.
-- Armazenamento de dados com SQLite.
+- **Dashboard:** visualização de indicadores gerais do sistema.
+- **Produtos:** cadastro, consulta, atualização e exclusão de produtos.
+- **Estoque:** acompanhamento das quantidades disponíveis e do valor total em estoque.
+- **Vendas:** registro de vendas com atualização automática do estoque.
+- **Histórico de vendas:** consulta das vendas realizadas.
+- **Relatórios:** visualização de indicadores de vendas e estoque.
 
 ## Tecnologias utilizadas
 
 - Java 21
-- Maven
+- JavaFX 21
 - SQLite
 - JDBC
+- Maven
+- CSS
 - Git e GitHub
-
-## Estrutura do projeto
-
-```text
-stockflow-java/
-├── src/
-│   └── main/
-│       └── java/
-│           └── com/
-│               └── stockflow/
-│                   ├── Main.java
-│                   ├── Produto.java
-│                   ├── Estoque.java
-│                   ├── Venda.java
-│                   └── Database.java
-├── pom.xml
-├── README.md
-├── LICENSE
-└── .gitignore
-```
 
 ## Como executar
 
@@ -52,48 +30,46 @@ stockflow-java/
 - Java JDK 21 ou superior.
 - Maven instalado.
 
-### Passos
+### Instalação
 
-1. Clone o repositório:
+Clone o repositório:
 
 ```bash
 git clone https://github.com/LauraDeveloper/stockflow-java.git
 ```
 
-2. Entre na pasta:
+Entre na pasta:
 
 ```bash
 cd stockflow-java
 ```
 
-3. Compile o projeto:
+Execute o projeto:
 
 ```bash
-mvn clean compile
+mvn javafx:run
 ```
 
-4. Execute a aplicação:
+## Estrutura do projeto
 
-```bash
-mvn exec:java -Dexec.mainClass="com.stockflow.Main"
+```text
+stockflow-java/
+├── src/
+│   └── main/
+│       ├── java/com/stockflow/
+│       └── resources/
+├── pom.xml
+└── README.md
 ```
 
-O banco de dados SQLite é utilizado para armazenar as informações da aplicação.
+## Objetivo
 
-## Desenvolvedora
+Este projeto tem como objetivo aplicar conhecimentos de programação orientada a objetos, persistência de dados, integração com banco de dados e desenvolvimento de interfaces gráficas em Java.
+
+## Autora
 
 **Anna Laura Silva**
 
-Estudante de Análise e Desenvolvimento de Sistemas (ADS).
+Estudante de Análise e Desenvolvimento de Sistemas na UEPB.
 
-- GitHub: [@LauraDeveloper](https://github.com/LauraDeveloper)
-
-## Próximos passos
-
-- Desenvolvimento de uma interface web.
-- Dashboard para visualização de indicadores.
-- Aprimoramento dos relatórios financeiros.
-
----
-
-Projeto desenvolvido para fins de aprendizado e prática em desenvolvimento de software.
+GitHub: [@LauraDeveloper](https://github.com/LauraDeveloper)
